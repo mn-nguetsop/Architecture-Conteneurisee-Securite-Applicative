@@ -6,7 +6,8 @@ Déploiement et durcissement d'une infrastructure multi-tiers combinant Flask, l
 
 ## Présentation du projet (CR380 – Automne 2026)
 
-* **Capsule vidéo (YouTube) :** [Regarder la présentation et la démonstration (14 min 44)](https://youtu.be/ilwhMW0IJzY)
+* **Capsule vidéo de présentation (YouTube) :** [Regarder la présentation et la démonstration (14 min 44)](https://youtu.be/ilwhMW0IJzY)
+* **Capsule vidéo de simulation dans le terminal PowerShell 7.6.10 (YouTube) :** [Regarder la simulation dans le terminal (5 min 55)](https://youtu.be/fMqA9sxFBAw)
 * **Support de présentation (PDF) :** [CR380_Groupe08_Presentation.pdf](docs/CR380_Groupe08_Presentation.pdf)
 
 ### Équipe de réalisation – Groupe 8
@@ -98,7 +99,7 @@ curl http://localhost:8080/notes
 
 **Sous Windows (`PowerShell`) :**
 *(Note : `curl` fonctionne directement sous PowerShell 7+, `cmd.exe` et Git Bash ; sous Windows PowerShell 5.1, `curl` est un alias de `Invoke-WebRequest`. Si vous utilisez `curl.exe` sous Windows, veillez à échapper les guillemets du JSON avec `\"` et à adapter les sauts de ligne ; `Invoke-RestMethod` ci-dessous évite ces contraintes d'échappement.)*
-```powershell
+```PowerShell
 # Vérifier la connexion à PostgreSQL
 Invoke-RestMethod -Uri "http://localhost:8080/"
 
@@ -137,3 +138,9 @@ docker compose ps
 - **Arrêter les conteneurs en conservant les données :** `docker compose down`
 - **Arrêter et supprimer le volume PostgreSQL :** `docker compose down -v`
 
+## Démonstration dans le terminal
+* **Poste hôte :** Windows 11 Pro (backend WSL2) — terminal **PowerShell 7**
+* **Conteneurisation :** Docker Desktop (Docker Engine & Docker Compose v2)
+[![Simulation pas à pas dans le terminal](docs/CR380_Groupe08_Simulation_Terminal.gif)](https://youtu.be/fMqA9sxFBAw)
+*Cliquez sur l'animation pour ouvrir la démonstration complète en HD sur YouTube (5 min 55**).<br>
+*Certains aspects sont ralentis pour améliorer le suivi.
